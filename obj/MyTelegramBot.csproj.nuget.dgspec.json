@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\USR\\OneDrive\\Рабочий стол\\Telegram-bot\\Guess the word\\MyTelegramBot.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\USR\\OneDrive\\Рабочий стол\\Telegram-bot\\Guess the word\\MyTelegramBot.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\USR\\OneDrive\\Рабочий стол\\Telegram-bot\\Guess the word\\MyTelegramBot.csproj",
+        "projectName": "MyTelegramBot",
+        "projectPath": "C:\\Users\\USR\\OneDrive\\Рабочий стол\\Telegram-bot\\Guess the word\\MyTelegramBot.csproj",
+        "packagesPath": "C:\\Users\\USR\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\USR\\OneDrive\\Рабочий стол\\Telegram-bot\\Guess the word\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\USR\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Npgsql": {
+              "target": "Package",
+              "version": "[9.0.3, )"
+            },
+            "Telegram.Bot": {
+              "target": "Package",
+              "version": "[18.0.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

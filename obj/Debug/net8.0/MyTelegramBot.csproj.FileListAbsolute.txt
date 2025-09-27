@@ -1,0 +1,42 @@
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\MyTelegramBot.exe
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\MyTelegramBot.deps.json
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\MyTelegramBot.runtimeconfig.json
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\MyTelegramBot.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\MyTelegramBot.pdb
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\Telegram.Bot.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\MyTelegramBot.csproj.AssemblyReference.cache
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\MyTelegramBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\MyTelegramBot.AssemblyInfoInputs.cache
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\MyTelegramBot.AssemblyInfo.cs
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\MyTelegramBot.csproj.CoreCompileInputs.cache
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\MyTelegr.50D35A66.Up2Date
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\MyTelegramBot.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\refint\MyTelegramBot.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\MyTelegramBot.pdb
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\MyTelegramBot.genruntimeconfig.cache
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\obj\Debug\net8.0\ref\MyTelegramBot.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\MyTelegramBot\bin\Debug\net8.0\Npgsql.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\MyTelegramBot.exe
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\MyTelegramBot.deps.json
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\MyTelegramBot.runtimeconfig.json
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\MyTelegramBot.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\MyTelegramBot.pdb
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\Npgsql.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\bin\Debug\net8.0\Telegram.Bot.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\MyTelegramBot.csproj.AssemblyReference.cache
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\MyTelegramBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\MyTelegramBot.AssemblyInfoInputs.cache
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\MyTelegramBot.AssemblyInfo.cs
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\MyTelegramBot.csproj.CoreCompileInputs.cache
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\MyTelegr.50D35A66.Up2Date
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\MyTelegramBot.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\refint\MyTelegramBot.dll
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\MyTelegramBot.pdb
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\MyTelegramBot.genruntimeconfig.cache
+C:\Users\USR\OneDrive\Рабочий стол\Telegram-bot\Guess the word\obj\Debug\net8.0\ref\MyTelegramBot.dll
